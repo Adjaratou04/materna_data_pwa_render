@@ -13,9 +13,9 @@ INSTALLER SUR UN TÉLÉPHONE
 L'application s'ouvre alors en plein écran, avec son icône, et fonctionne aussi sans connexion.
 
 CONTENU
-- index.html : page de connexion (patiente ou soignant)
-- index.html#/patiente : application patiente
-- index.html#/pro : espace professionnel
+- index.html#/patiente : espace patiente (accueil, connexion, carnet)
+- index.html#/pro : espace professionnel (accueil, connexion soignant, logiciel)
+- index.html : page de choix entre les deux espaces
 - manifest.webmanifest, sw.js, icones/ : fichiers qui rendent l'application installable et utilisable hors connexion
 
 Important : ouvrir index.html par un double-clic sur l'ordinateur ne suffit pas pour l'installer :
