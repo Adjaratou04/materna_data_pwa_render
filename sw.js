@@ -1,5 +1,5 @@
-// Service worker Materna Data, version d7ca17b41b
-const CACHE = 'materna-d7ca17b41b';
+// Service worker Materna Data, version espaces-v3
+const CACHE = 'materna-espaces-v4';
 const FICHIERS = [
  "./",
  "./LISEZMOI.txt",
@@ -19,7 +19,7 @@ const FICHIERS = [
  "./assets/arimo-latin-600-normal-Du-JiaR-.woff2",
  "./assets/arimo-latin-700-normal-5N4SOCHd.woff2",
  "./assets/arimo-latin-700-normal-B2tI4yrD.woff",
- "./assets/index-11kNn9KC.js",
+ "./assets/index-espaces-v3.js",
  "./assets/index-TZ2bky6m.css",
  "./assets/ubuntu-latin-400-italic-CcPVPnSL.woff2",
  "./assets/ubuntu-latin-400-italic-Dj_iBw3k.woff",
