@@ -1,5 +1,5 @@
 // Service worker Materna Data, version espaces-v3
-const CACHE = 'materna-espaces-v4';
+const CACHE = 'materna-espaces-v5';
 const FICHIERS = [
  "./",
  "./LISEZMOI.txt",
